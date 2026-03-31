@@ -13,15 +13,15 @@ Join the community: https://community.cncf.io/cloud-native-austria
 
 Here’s an overview of the **main public repositories** under this organization.  [oai_citation:2‡GitHub](https://github.com/cloud-native-austria)
 
-| Repo                          | Purpose                                                                                |
-|-------------------------------|----------------------------------------------------------------------------------------|
-| **.github**                   | Organization-wide GitHub config repository (templates, workflows, issue/PR templates). |
-| **association**               | Docs & materials related to the **legal association (Verein)** and governance.         |
-| **cna-website**               | The main website source for *cloud-native.at*.                                         |
-| **kcd-austria**               | Org repo for former **Kubernetes Community Days Austria** (event planning & content).  |
-| **kcd-austria-website**       | Website source for Kubernetes Community / Cloud Native Days Austria.                   |
-| **cloud-native-days-austria** | Source for Cloud Native Days Austria event(s).                                         |
-| **cncf-graz**                 | CNCF Community Chapter Graz repository.                                                |
+| Repo                                  | Purpose                                                                                |
+|---------------------------------------|----------------------------------------------------------------------------------------|
+| **.github**                           | Organization-wide GitHub config repository (templates, workflows, issue/PR templates). |
+| **association**                       | Docs & materials related to the **legal association (Verein)** and governance.         |
+| **cna-website**                       | The main website source for *cloud-native.at*.                                         |
+| **kcd-austria**                       | Org repo for former **Kubernetes Community Days Austria** (event planning & content).  |
+| **cloud-native-days-austria-website** | Website source for Cloud Native Days Austria.                                          |
+| **cloud-native-days-austria**         | Source for Cloud Native Days Austria event(s).                                         |
+| **cncf-graz**                         | CNCF Community Chapter Graz repository.                                                |
 
 ## 📈 Organization Purpose
 
